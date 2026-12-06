@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio Đoàn Gia Hòa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* Layout: plain single column. Name and intro on top then projects as a simple list. */
+:root{
+  --bg:#dddddd; --paper:#ffffff; --ink:#666666; --head:#555555; --muted:#7a7a7a; --line:#e6e6e6; --accent:#34799e;
+  --serif:Merriweather,Georgia,"Times New Roman",serif;
+  --sans:"Be Vietnam Pro","Helvetica Neue",Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:56px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15.5px/1.7 var(--sans)}
+.page{max-width:860px;margin:0 auto;background:var(--paper);min-height:100vh}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid transparent}
+a:hover{border-bottom-color:var(--accent)}
+a:focus-visible,details summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:780px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;color:var(--head);margin:0;text-wrap:balance}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="page">
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;justify-content:center;gap:2px;overflow-x:auto}
+.nav a{padding:14px 16px;font-size:13.5px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--accent);white-space:nowrap;border-bottom:0}
+.nav a:hover{background:#eef4f8}
+.nav a.on{background:var(--accent);color:#fff}
+</style>
+<nav class="nav" aria-label="Điều hướng"><div class="wrap">
+  <a href="#about">Giới thiệu</a><a href="#projects">Dự án</a><a href="#resume">Hồ sơ</a><a href="#contact">Liên hệ</a>
+</div></nav>
+
+<style>
+.hero{padding:56px 0 28px}
+.hero h1{font-size:44px;line-height:1.2}
+.hero .sub{color:var(--muted);margin:4px 0 22px}
+.hero p{max-width:620px;margin:0 0 12px}
+.hero .quick{margin-top:18px;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14.5px}
+@media (max-width:560px){.hero h1{font-size:32px}}
+</style>
+<div class="wrap">
+<header class="hero" id="about">
+  <h1>Đoàn Gia Hòa</h1>
+  <div class="sub">Unity Developer · Mochoo Studio</div>
+  <p>Unity Developer với hơn 1 năm kinh nghiệm phát triển và phát hành game mobile thương mại trên Google Play tại Mochoo Studio. Mạnh về xây dựng kiến trúc hệ thống gameplay, UI framework và tích hợp IAP, quảng cáo, analytics vào các tính năng live. Mong muốn tìm một môi trường chuyên nghiệp để tiếp tục học hỏi, đảm nhận những thử thách lớn hơn và phát triển thành một game developer vững vàng hơn.</p>
+  <div class="quick">
+    <a href="https://github.com/jhcutee" target="_blank" rel="noopener">GitHub</a>
+    <a href="mailto:jhviggaa@gmail.com">jhviggaa@gmail.com</a>
+    <a href="tel:0357948368">0357 948 368</a>
+  </div>
+</header>
+</div>
+
+<style>
+.sec{padding:44px 0 8px}
+.sec>h2{font-size:28px;padding-bottom:12px;border-bottom:1px solid var(--line);margin-bottom:6px}
+.tl{list-style:none;margin:22px 0 0;padding:0 0 0 26px;border-left:2px solid #d9d9d9}
+.tl>li{position:relative;padding:0 0 30px}
+.tl>li::before{content:"";position:absolute;left:-34px;top:5px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--accent)}
+.tl>li.yr{padding:0 0 14px}
+.tl>li.yr::before{background:var(--accent);left:-35px;top:8px;width:16px;height:16px;border:0}
+.tl .yr b{font:400 22px/1.3 var(--serif);color:var(--head)}
+.when{font-size:13.5px;color:var(--muted);letter-spacing:.04em}
+.tag{margin-left:10px;font-size:12px;padding:1px 8px;border:1px solid var(--line);border-radius:3px;color:var(--muted)}
+.tl h3{font-size:21px;color:#444;margin:2px 0 2px}
+.meta{color:var(--muted);font-size:14px;margin:0 0 6px}
+.tl p{margin:0 0 10px}
+details.more>summary{display:inline-block;cursor:pointer;list-style:none;color:var(--accent);font-size:14.5px;border-bottom:1px solid transparent}
+details.more>summary::-webkit-details-marker{display:none}
+details.more>summary::after{content:" ▾"}
+details.more[open]>summary::after{content:" ▴"}
+details.more>summary:hover{border-bottom-color:var(--accent)}
+details.more[open]>summary{margin-bottom:6px}
+.body{border-left:3px solid #e3edf3;padding:2px 0 2px 16px;margin-top:4px}
+.body h4{font:600 14.5px/1.4 var(--sans);color:#444;margin:10px 0 4px}
+.body ul{margin:0;padding-left:20px}
+.body li{margin:3px 0}
+.shots{display:flex;gap:8px;overflow-x:auto;margin:8px 0 12px}
+.shots img{height:200px;width:auto;border-radius:6px;border:1px solid var(--line);flex:none}
+.links{margin-top:12px;display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14.5px}
+details.lvl{margin-top:10px;font-size:14px}
+details.lvl summary{cursor:pointer;color:var(--accent)}
+.lv{margin:6px 0 0;color:var(--muted);font-variant-numeric:tabular-nums;line-height:1.8}
+</style>
+<div class="wrap">
+<section class="sec" id="projects">
+  <h2>Dự án</h2>
+  <ol class="tl">
+    <li class="yr"><b>2026</b></li>
+    <li>
+      <div class="when">7/2026 - 11/2026<span class="tag">Mochoo Studio</span></div>
+      <h3>Packtopia: Triple Match &amp; Pack</h3>
+      <div class="meta">Phối hợp phát hành cùng <a href="https://rocketgamestudio.com/vi" target="_blank" rel="noopener">Rocket Game Studio</a> · Unity 6.3, Android</div>
+      <p>Game puzzle triple-match và xếp đồ, kết hợp meta xây dựng khu nghỉ dưỡng.</p>
+      <details class="more">
+        <summary>Xem chi tiết</summary>
+        <div class="body">
+        <div class="shots">
+          <img src="img/pack1.jpg" alt="Packtopia: Triple Match &amp; Pack" loading="lazy">
+          <img src="img/pack2.jpg" alt="Packtopia: Triple Match &amp; Pack" loading="lazy">
+          <img src="img/pack3.jpg" alt="Packtopia: Triple Match &amp; Pack" loading="lazy">
+        </div>
+        <h4>Phần việc của mình</h4>
+        <ul>
+          <li>Tái sử dụng và mở rộng framework gameplay từ DreamyTruck để dựng game mới nhanh.</li>
+          <li>Xây dựng UI Gameplay và UI Home theo dạng module: popup, mở khóa tính năng, booster trước màn chơi.</li>
+          <li>Làm các tính năng LiveOps và meta: Golden Pass, Thief Tower (sự kiện giới hạn thời gian), Resort (meta xây dựng khu nghỉ dưỡng có hệ thống lưu riêng), rương sao, daily login, daily rewards.</li>
+          <li>Tích hợp Unity IAP 5.x hoàn chỉnh (mua hàng, xử lý đơn treo, khôi phục giao dịch), offer pack và tracking giao dịch.</li>
+          <li>Dựng 64 level, từ Level 56 đến Level 230.</li>
+        </ul>
+        <details class="lvl"><summary>Danh sách 64 level đã dựng</summary><div class="lv" data-levels="pack"></div></details>
+        <div class="links"><a href="https://youtu.be/bSIMuG8WsZQ" target="_blank" rel="noopener">Video demo ↗</a> <a href="https://apkpure.com/vn/packtopia-triple-match-pack/com.p.moch.packtopia" target="_blank" rel="noopener">Trang tải APK ↗</a></div>
+        </div>
+      </details>
+    </li>
+    <li>
+      <div class="when">4/2026 - 8/2026<span class="tag">Mochoo Studio</span></div>
+      <h3>DreamyTruck</h3>
+      <div class="meta">Phối hợp phát hành cùng <a href="https://falcongames.com/?lang=vi" target="_blank" rel="noopener">Falcon Game Studio</a> · Unity 6, Android</div>
+      <p>Game puzzle tìm đồ vật và trang trí xe, có booster và các tính năng meta hằng ngày. Mình phụ trách gần như toàn bộ phần client.</p>
+      <details class="more">
+        <summary>Xem chi tiết</summary>
+        <div class="body">
+        <div class="shots">
+          <img src="img/truck1.jpg" alt="DreamyTruck" loading="lazy">
+          <img src="img/truck2.jpg" alt="DreamyTruck" loading="lazy">
+        </div>
+        <h4>Phần việc của mình</h4>
+        <ul>
+          <li>Thiết kế hệ thống gameplay cốt lõi: luồng Loading, Home, GamePlay, quản lý state, điều khiển input và camera, luồng thắng và thua.</li>
+          <li>Xây dựng hệ thống booster và pregame booster dễ mở rộng.</li>
+          <li>Làm shop và kinh tế phần thưởng theo hướng data-driven.</li>
+          <li>Làm các tính năng giữ chân người chơi: rương sao, daily missions, daily reward, daily login, win streak.</li>
+          <li>Tích hợp IAP, quảng cáo rewarded và analytics (Firebase, AppsFlyer) vào gameplay và shop.</li>
+          <li>Xây dựng UI Gameplay và UI Home.</li>
+          <li>Dựng 25 level.</li>
+        </ul>
+        <details class="lvl"><summary>Danh sách 25 level đã dựng</summary><div class="lv" data-levels="truck"></div></details>
+        <div class="links"><a href="https://youtu.be/_Qgkp_Ox6ek" target="_blank" rel="noopener">Video demo ↗</a> <a href="https://dreamy-truck.vi.softonic.com/android" target="_blank" rel="noopener">Trang tải APK ↗</a></div>
+        </div>
+      </details>
+    </li>
+    <li class="yr"><b>2025</b></li>
+    <li>
+      <div class="when">10/2025 - 4/2026<span class="tag">Mochoo Studio</span></div>
+      <h3>DreamyLab</h3>
+      <div class="meta">Phối hợp phát hành cùng ABI Game Studio · Unity 6, Android</div>
+      <p>Game puzzle DIY và thời trang theo từng bước.</p>
+      <details class="more">
+        <summary>Xem chi tiết</summary>
+        <div class="body">
+        <h4>Phần việc của mình</h4>
+        <ul>
+          <li>Dựng 15 level trên luồng level theo từng bước dùng chung.</li>
+          <li>Xây dựng framework tương tác kéo-thả có thể tái sử dụng cho các level.</li>
+          <li>Làm UI Gameplay: Win, Lose, Pause, booster và gacha.</li>
+          <li>Làm UI Home: danh sách chọn level cuộn mượt (object pooling), Daily Login.</li>
+          <li>Làm tutorial, SFX và sửa lỗi trên mobile.</li>
+        </ul>
+        <details class="lvl"><summary>Danh sách 15 level đã dựng</summary><div class="lv" data-levels="lab"></div></details>
+        <div class="links"><a href="https://www.youtube.com/watch?v=4ooCYmz0t18" target="_blank" rel="noopener">Video chơi đủ 15 level ↗</a> <a href="https://dreamy-lab.vi.softonic.com/android" target="_blank" rel="noopener">Trang tải APK ↗</a></div>
+        </div>
+      </details>
+    </li>
+    <li>
+      <div class="when">4/2025 - 6/2025<span class="tag">Cá nhân</span></div>
+      <h3>Arcane Stronghold</h3>
+      <div class="meta">Unity, 2D</div>
+      <p>Game tower defense với trụ nguyên tố và các đợt quái.</p>
+      <details class="more">
+        <summary>Xem chi tiết</summary>
+        <div class="body">
+        <div class="links"><a href="https://www.youtube.com/watch?v=G4Y-CNlBhVg" target="_blank" rel="noopener">Video demo ↗</a> <a href="https://github.com/jhcutee/arcane-stronghold" target="_blank" rel="noopener">Mã nguồn ↗</a></div>
+        </div>
+      </details>
+    </li>
+    <li>
+      <div class="when">3/2025 - 4/2025<span class="tag">Cá nhân</span></div>
+      <h3>Fruit Triple Tile</h3>
+      <div class="meta">Unity, 2D</div>
+      <p>Game puzzle tile-match casual có kỹ năng hỗ trợ.</p>
+      <details class="more">
+        <summary>Xem chi tiết</summary>
+        <div class="body">
+        <div class="links"><a href="https://www.youtube.com/watch?v=xmCGfpFR0NQ" target="_blank" rel="noopener">Video demo ↗</a> <a href="https://github.com/jhcutee/Fruit-Triple-Tile-Match-Puzzle" target="_blank" rel="noopener">Mã nguồn ↗</a></div>
+        </div>
+      </details>
+    </li>
+    <li>
+      <div class="when">2/2025 - 3/2025<span class="tag">Cá nhân</span></div>
+      <h3>Crowd Runner</h3>
+      <div class="meta">Unity, 3D</div>
+      <p>Game runner với lựa chọn đường đi, bẫy và vật phẩm thưởng.</p>
+      <details class="more">
+        <summary>Xem chi tiết</summary>
+        <div class="body">
+        <div class="links"><a href="https://www.youtube.com/watch?v=IeQix6llsZY" target="_blank" rel="noopener">Video demo ↗</a> <a href="https://github.com/jhcutee/CrowdRunners" target="_blank" rel="noopener">Mã nguồn ↗</a></div>
+        </div>
+      </details>
+    </li>
+  </ol>
+</section>
+
+<style>
+.res{padding:20px 0 6px}
+.res h3{font-size:19px;margin-bottom:6px}
+.row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.row span{color:var(--muted);font-size:14px}
+.skills{display:grid;grid-template-columns:150px 1fr;gap:8px 18px;margin:0}
+.skills dt{font-weight:600;color:#444}
+.skills dd{margin:0}
+@media (max-width:560px){.skills{grid-template-columns:1fr;gap:0}.skills dd{margin-bottom:10px}}
+</style>
+<section class="sec" id="resume">
+  <h2>Hồ sơ</h2>
+  <div class="res">
+    <h3>Kinh nghiệm</h3>
+    <div class="row"><b>Mochoo Studio, Unity Developer</b><span>9/2025 - Hiện tại</span></div>
+    <p style="margin:4px 0 0">Tham gia phát triển 3 game mobile casual trên Unity 6 (Android) trong team nhiều developer, phụ trách hệ thống gameplay, UI, tính năng meta và monetization.</p>
+  </div>
+  <div class="res">
+    <h3>Học vấn</h3>
+    <div class="row"><b>Đại học Công nghiệp Hà Nội, Công nghệ thông tin</b><span>9/2021 - 8/2025</span></div>
+    <p style="margin:4px 0 0">Xếp loại Khá, GPA 2.86.</p>
+  </div>
+  <div class="res">
+    <h3>Kỹ năng</h3>
+    <dl class="skills">
+      <dt>Unity &amp; C#</dt><dd>Unity cho game 2D và 3D: MonoBehaviour lifecycle, Scenes, Prefabs, Animator, uGUI, ScriptableObject, Coroutines, Particle System, Physics; Spine, DOTween, Unity Localization. C# và OOP.</dd>
+      <dt>SDK &amp; monetization</dt><dd>Unity IAP, quảng cáo rewarded và MREC trên AppLovin MAX / AdMob, AppsFlyer, Firebase Analytics và Remote Config.</dd>
+      <dt>Hệ thống game</dt><dd>Game flow và quản lý state, framework gameplay và UI tái sử dụng, tính năng meta (daily login, nhiệm vụ, sự kiện, battle pass), kinh tế trong game, design pattern và cấu hình data-driven.</dd>
+      <dt>Debug &amp; công cụ</dt><dd>Tìm và sửa lỗi gameplay, UI, build; Git/GitHub; Visual Studio, VS Code; build Android và phát hành lên Google Play.</dd>
+    </dl>
+  </div>
+</section>
+
+<style>
+.contact{margin:16px 0 0;display:grid;grid-template-columns:110px 1fr;gap:6px 16px}
+.contact dt{color:var(--muted)}
+.contact dd{margin:0}
+footer{margin-top:56px;padding:20px 0 32px;border-top:1px solid var(--line);color:var(--muted);font-size:13.5px}
+</style>
+<section class="sec" id="contact">
+  <h2>Liên hệ</h2>
+  <dl class="contact">
+    <dt>Email</dt><dd><a href="mailto:jhviggaa@gmail.com">jhviggaa@gmail.com</a></dd>
+    <dt>Điện thoại</dt><dd><a href="tel:0357948368">0357 948 368</a></dd>
+    <dt>GitHub</dt><dd><a href="https://github.com/jhcutee" target="_blank" rel="noopener">github.com/jhcutee</a></dd>
+    <dt>Nơi ở</dt><dd>Đông Anh, Hà Nội</dd>
+  </dl>
+</section>
+<footer>© 2026 Đoàn Gia Hòa</footer>
+</div>
+
+</div>
+<script>
+(function(){
+  var lv={
+    lab:[4,7,12,17,19,20,26,29,32,35,44,45,48,51,57],
+    truck:[2,4,13,18,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40],
+    pack:[56,62,63,68,69,70,73,79,81,90,93,96,103,106,108,110,111,117,'118a',122,129,131,132,133,137,142,144,146,149,152,153,157,159,161,163,165,168,171,172,173,178,180,182,183,188,190,193,195,199,200,202,204,205,206,207,209,211,215,216,219,220,222,224,230]
+  };
+  document.querySelectorAll('[data-levels]').forEach(function(box){
+    box.textContent='Level '+(lv[box.getAttribute('data-levels')]||[]).join(', ');
+  });
+})();
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.nav a'));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
+  function mark(){
+    var y=window.scrollY+120,cur=0;
+    secs.forEach(function(el,i){if(el&&el.offsetTop<=y)cur=i});
+    links.forEach(function(a,i){a.classList.toggle('on',i===cur)});
+  }
+  window.addEventListener('scroll',mark,{passive:true});mark();
+})();
+</script>
+</body>
+</html>
